@@ -1,5 +1,5 @@
 ---
-name: llm-as-judge
+name: llm-judge-ensemble
 description: Build a cost-efficient LLM evaluation ensemble with sampling, tiebreakers, and deterministic validators. Learned from 600+ production runs judging local Ollama models.
 homepage: https://github.com/reddinft/skill-llm-as-judge
 metadata:
